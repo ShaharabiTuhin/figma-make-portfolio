@@ -48,9 +48,9 @@ export function About() {
             <CardContent>
               <div className="space-y-4">
                 <div>
-                  <h3 className="font-semibold">Bachelor of Technology in Computer Science</h3>
-                  <p className="text-muted-foreground">Indian Institute of Technology</p>
-                  <p className="text-sm text-muted-foreground">2020 - 2024 | CGPA: 8.9/10</p>
+                  <h3 className="font-semibold">BSc. in Computer Science and Engineering</h3>
+                  <p className="text-muted-foreground">International Islamic University Chittagong</p>
+                  <p className="text-sm text-muted-foreground">2023 - 2026</p>
                 </div>
                 <div>
                   <h3 className="font-semibold">Relevant Coursework</h3>

@@ -8,7 +8,7 @@ export function Gallery() {
 
   const galleryImages = [
     {
-      src: 'https://images.unsplash.com/photo-1751551525897-d34215e47785?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwcm9ncmFtbWluZyUyMHdvcmtzcGFjZSUyMHNldHVwfGVufDF8fHx8MTc1NzQwNTA0OHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral',
+      src: 'https://www.linkedin.com/feed/update/urn:li:activity:7200778758344118273/',
       alt: 'My Programming Workspace',
       title: 'Development Setup'
     },

@@ -18,7 +18,7 @@ export function Hero() {
 
           <div className="space-y-2 mb-6">
             <p className="text-sm uppercase tracking-widest text-primary/80 font-medium">
-              Hello! I am Developer
+              Assalamualikum
             </p>
             <h1 className="text-5xl md:text-5xl font-bold mb-4">
               <span className="glow-text" style={{ color: 'white' }}>
@@ -32,7 +32,7 @@ export function Hero() {
           </h2>
 
           <p className="text-lg text-muted-foreground max-w-3xl mx-auto leading-relaxed mb-8">
-            Currently, I'm a Software Engineer at <span className="text-primary font-medium">@TechCorp</span>,
+            Currently, I'm a Software Engineer at <span className="text-primary font-medium">@shaharabi.link</span>,
             focused on building innovative web applications and solving complex problems.
             I enjoy creating digital experiences that make a difference.
           </p>
@@ -56,28 +56,28 @@ export function Hero() {
 
         <div className="flex justify-center space-x-8">
           <a
-            href="https://github.com"
+            href="https://github.com/ShaharabiTuhin"
             className="text-muted-foreground hover:text-primary transition-all duration-300 hover:scale-110 hover:glow"
             aria-label="GitHub"
           >
             <Github className="h-6 w-6" />
           </a>
           <a
-            href="https://linkedin.com"
+            href="https://www.linkedin.com/in/shaharabi/"
             className="text-muted-foreground hover:text-primary transition-all duration-300 hover:scale-110 hover:glow"
             aria-label="LinkedIn"
           >
             <Linkedin className="h-6 w-6" />
           </a>
           <a
-            href="https://twitter.com"
+            href="https://x.com/ShaharabiTuhin"
             className="text-muted-foreground hover:text-primary transition-all duration-300 hover:scale-110 hover:glow"
             aria-label="Twitter"
           >
             <Twitter className="h-6 w-6" />
           </a>
           <a
-            href="mailto:john@example.com"
+            href="shaharabituhin@gmail.com"
             className="text-muted-foreground hover:text-primary transition-all duration-300 hover:scale-110 hover:glow"
             aria-label="Email"
           >
